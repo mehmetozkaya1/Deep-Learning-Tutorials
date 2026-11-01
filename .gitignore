@@ -1,2 +1,6 @@
+.vscode
 02_PyTorch_Tutorials/data/
 02_PyTorch_Tutorials/models/
+**/__pycache__
+04_Implementation/**/dataset
+04_Implementation/**/trained_model/
