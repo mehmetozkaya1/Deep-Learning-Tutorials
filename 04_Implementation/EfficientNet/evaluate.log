@@ -1,0 +1,39 @@
+﻿
+===== From scratch =====
+               Class | Precision | Recall |     F1 | Support
+--------------------------------------------------------------
+            Shih-Tzu |     0.478 |  0.611 |  0.536 |     409
+ Rhodesian ridgeback |     0.701 |  0.610 |  0.653 |     408
+              Beagle |     0.571 |  0.615 |  0.592 |     418
+    English foxhound |     0.844 |  0.290 |  0.432 |     224
+      Border terrier |     0.541 |  0.696 |  0.609 |     401
+  Australian terrier |     0.618 |  0.509 |  0.558 |     407
+    Golden retriever |     0.618 |  0.439 |  0.513 |     401
+Old English sheepdog |     0.586 |  0.656 |  0.619 |     422
+             Samoyed |     0.745 |  0.802 |  0.772 |     429
+               Dingo |     0.547 |  0.605 |  0.575 |     410
+
+Overall Accuracy: 59.86%
+Wrong predictions: 1577 / 3929
+
+===== Fine-tuned =====
+               Class | Precision | Recall |     F1 | Support
+--------------------------------------------------------------
+            Shih-Tzu |     0.913 |  0.951 |  0.932 |     409
+ Rhodesian ridgeback |     0.911 |  0.958 |  0.934 |     408
+              Beagle |     0.847 |  0.911 |  0.878 |     418
+    English foxhound |     0.888 |  0.670 |  0.763 |     224
+      Border terrier |     0.917 |  0.938 |  0.927 |     401
+  Australian terrier |     0.951 |  0.904 |  0.927 |     407
+    Golden retriever |     0.945 |  0.943 |  0.944 |     401
+Old English sheepdog |     0.962 |  0.962 |  0.962 |     422
+             Samoyed |     0.957 |  0.984 |  0.970 |     429
+               Dingo |     0.947 |  0.912 |  0.929 |     410
+
+Overall Accuracy: 92.52%
+Wrong predictions: 294 / 3929
+
+===== Summary =====
+  From scratch: 59.86%
+    Fine-tuned: 92.52%
+Figures saved to results/
