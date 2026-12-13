@@ -30,11 +30,11 @@ PyTorch temellerini bitirdim. Bunlar, sonraki projelerde lazım olacak yardımc�
 
 | # | ✅ | Video | Ne öğrenirsin |
 |---|---|---|---|
-| 1 | [ ] | [LeNet-5 — CNN Architecture](https://youtu.be/fcOW-Zyb5Bo) | Conv, Pool ve FC katmanlarının en sade hali, ısınma için |
-| 2 | [ ] | [VGG — CNN Architecture](https://youtu.be/ACmuBbuXn20) | Ağı bir config listesinden otomatik kurmak |
-| 3 | [ ] | [Inception v1 (GoogLeNet) — CNN Architecture](https://youtu.be/uQc4Fs7yx5I) | Paralel kollar, 1x1 conv, `torch.cat` |
-| 4 | [ ] | [ResNet — CNN Architecture](https://youtu.be/DkNIBBBvcPs) | Residual block, skip connection, bottleneck |
-| 5 | [ ] | [EfficientNet — CNN Architecture](https://youtu.be/fR_0o25kigM) | Depthwise conv, Squeeze-Excitation, compound scaling |
+| 1 | [X] | [LeNet-5 — CNN Architecture](https://youtu.be/fcOW-Zyb5Bo) | Conv, Pool ve FC katmanlarının en sade hali, ısınma için |
+| 2 | [X] | [VGG — CNN Architecture](https://youtu.be/ACmuBbuXn20) | Ağı bir config listesinden otomatik kurmak |
+| 3 | [X] | [Inception v1 (GoogLeNet) — CNN Architecture](https://youtu.be/uQc4Fs7yx5I) | Paralel kollar, 1x1 conv, `torch.cat` |
+| 4 | [X] | [ResNet — CNN Architecture](https://youtu.be/DkNIBBBvcPs) | Residual block, skip connection, bottleneck |
+| 5 | [X] | [EfficientNet — CNN Architecture](https://youtu.be/fR_0o25kigM) | Depthwise conv, Squeeze-Excitation, compound scaling |
 
 🛠️ **Mini proje:** Kendi yazdığın VGG ve ResNet'i CIFAR-10 üzerinde eğit. Doğruluk, parametre sayısı ve eğitim süresini bir tabloda karşılaştır (Lecture 8'deki backbone karşılaştırması).
 
@@ -46,8 +46,8 @@ PyTorch temellerini bitirdim. Bunlar, sonraki projelerde lazım olacak yardımc�
 
 | # | ✅ | Video | Ne öğrenirsin |
 |---|---|---|---|
-| 6 | [ ] | 🔍 [U-NET Paper Walkthrough](https://www.youtube.com/results?search_query=Aladdin+Persson+U-NET+Paper+Walkthrough) | Makaleyi okumak, encoder-decoder mantığı |
-| 7 | [ ] | [Semantic Segmentation with U-NET (everything from scratch)](https://youtu.be/IHq1t7NxS8k) | Custom Dataset, Albumentations, Dice score ve uçtan uca eğitim |
+| 6 | [X] | 🔍 [U-NET Paper Walkthrough](https://www.youtube.com/results?search_query=Aladdin+Persson+U-NET+Paper+Walkthrough) | Makaleyi okumak, encoder-decoder mantığı |
+| 7 | [X] | [Semantic Segmentation with U-NET (everything from scratch)](https://youtu.be/IHq1t7NxS8k) | Custom Dataset, Albumentations, Dice score ve uçtan uca eğitim |
 
 🛠️ **Mini proje:** Carvana veya Oxford-IIIT Pet veri setinde maske tahmini yap.
 
