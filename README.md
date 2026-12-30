@@ -70,6 +70,25 @@ Every architecture in [`04_Implementation/`](04_Implementation/) follows the sam
 
 Trained on a single NVIDIA GeForce RTX 4060 Laptop GPU. The models use different datasets, so accuracies are only directly comparable between ResNet-50 and EfficientNet-B0.
 
+### Sample results
+
+<table>
+  <tr>
+    <td width="50%"><img src="04_Implementation/UNet/results/random_predictions.png" alt="U-Net predictions"></td>
+    <td width="50%"><img src="04_Implementation/EfficientNet/results/random_predictions_finetuned.png" alt="EfficientNet-B0 predictions"><br><br>
+        <img src="04_Implementation/VGG/results/confusion_matrix.png" alt="VGG-16 confusion matrix"></td>
+  </tr>
+  <tr>
+    <td><b>U-Net</b>: image, true mask, predicted mask and overlay (Oxford-IIIT Pet)</td>
+    <td><b>Top:</b> EfficientNet-B0 fine-tuned on Imagewoof (green = correct, red = wrong)<br><b>Bottom:</b> VGG-16 confusion matrix on CIFAR-10 (cat ↔ dog is the hardest pair)</td>
+  </tr>
+</table>
+
+<p align="center"><img src="04_Implementation/ResNet/results/training_curves.png" alt="ResNet-50 training curves" width="85%"><br>
+<em>ResNet-50 on Imagewoof: from scratch (blue) vs. ImageNet fine-tune (orange), same architecture and data.</em></p>
+
+More figures (training curves, confusion matrices, correct and wrong predictions) are in each model's `results/` folder.
+
 ### Setup
 
 ```bash
